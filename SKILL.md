@@ -44,12 +44,15 @@ help them. Accurate diagnosis does.
 
 | Domain | File | Load when |
 |---|---|---|
-| UI / web / posters / menus / marketing visuals | `references/visual-design.md` | The work is something you see |
-| Code (any language) | `references/code.md` | The work is source code |
-| Prose, copy, blog posts, emails, scripts | `references/writing.md` | The work is written text |
-| AI-generated images | `references/ai-imagery.md` | The work includes rendered images |
+| UI / web / app design | `references/visual-design.md` | Digital screens |
+| Print: posters, menus, packaging, flyers | `references/physical-design.md` | Anything that gets printed or physically handled |
+| Code (any language) | `references/code.md` | Source code |
+| Prose, copy, blog posts, emails, scripts | `references/writing.md` | Written text |
+| Diagnosing AI-generated images | `references/ai-imagery.md` | Reviewing existing generated images for errors/tells |
+| Prompting to avoid AI image defaults | `references/image-prompting.md` | Writing prompts for Midjourney, DALL-E, Flux, etc. |
+| Video: AI video, motion graphics, voiceover | `references/video.md` | Any video work |
 
-If the work spans multiple domains (a landing page with copy, layout, and code), load all of them.
+If the work spans multiple domains, load all relevant files.
 
 ## Core principles
 

@@ -183,20 +183,4 @@ If any hard error appears: regenerate. Do not use.
 If only aesthetic defaults: regenerate with a specific, motivated direction, or replace
 with real photography.
 
----
-
-## For video
-
-Frame-to-frame consistency is the primary tell in AI video. What to check:
-
-- **Finger count** changes between frames
-- **Face structure** subtly shifts across cuts — jaw width, eye distance
-- **Hair** moves against gravity or through shoulders
-- **Clothing patterns** shift or don't follow the body correctly
-- **Backgrounds** ripple, flicker, or change between frames
-- **Blink cadence** — either no blinking, or blinking too uniformly at impossible regularity
-- **Expression transitions** — the smile moves but the cheeks don't rise; the face
-  changes expression without the muscles underneath driving it
-
-In AI video, nothing is consistently wrong in the way a real mistake is consistently wrong.
-It's inconsistently wrong in every frame, which is a different and harder problem to fix.
+For video diagnosis and motion graphics, see `references/video.md`.
